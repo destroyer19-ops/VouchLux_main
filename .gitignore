@@ -23,6 +23,10 @@
 # misc
 .DS_Store
 *.pem
+/public/bg1.png
+*.pdf
+*.mp4
+/public/media/
 
 # debug
 npm-debug.log*
